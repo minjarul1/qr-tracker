@@ -1,3 +1,5 @@
+> **No longer used.** Clicks are now counted by `tracker.js`. See README.md.
+
 # QR Code Tracker - Setup Guide
 
 ## How It Works

@@ -1,26 +1,13 @@
-# QR Code Link Tracker
+# AI Technology Gopalpur: link page
 
-A tracking system that collects visitor data when users open links via QR codes.
+Live page: https://minjarul1.github.io/qr-tracker/
 
-## Features
-- QR code generation with custom tracking links
-- Visitor tracking (location, device, browser info)
-- n8n webhook integration for data collection
-- Real-time statistics dashboard
+Two buttons, Facebook and WhatsApp, with live click counts.
 
-## How It Works
-1. Generate QR code with tracking link
-2. User scans QR code and opens link
-3. System collects visitor data and sends to n8n
-4. View collected data in n8n workflows
+## How clicks are counted
+- `index.html` is the page. The buttons are normal links, so they open even if counting is down.
+- `tracker.js` sends each click to the tracker server. If the server can't be reached, the click stays in the visitor's browser and is sent on their next visit, for up to 7 days.
+- A double tap counts once. A later click by the same person counts again.
+- Each browser gets a random ID to count people. No name or IP address is stored.
 
-## Tracking Data Collected
-- Visitor ID (unique per browser)
-- Timestamp
-- IP Address (via n8n)
-- Geolocation (approximate)
-- User Agent
-- Screen Resolution
-- Language
-- Referrer
-- Connection Type
+The older setup with CountAPI and n8n stopped working and is no longer used. The n8n files are kept only for reference.

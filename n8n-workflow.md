@@ -1,3 +1,5 @@
+> **No longer used.** Clicks are now counted by `tracker.js`. See README.md.
+
 # n8n QR Tracker Webhook Setup
 
 ## Create This Workflow in n8n

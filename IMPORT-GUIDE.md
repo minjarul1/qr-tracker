@@ -1,3 +1,5 @@
+> **No longer used.** Clicks are now counted by `tracker.js`. See README.md.
+
 # n8n Workflow JSON Import Guide
 
 ## Workflow: QR Link Tracker - Collect Visitor Data
